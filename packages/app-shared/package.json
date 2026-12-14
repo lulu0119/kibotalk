@@ -32,7 +32,7 @@
     "@sherpaw/speaker-identification": "0.3.0",
     "@sherpaw/vad": "0.3.0",
     "idb-keyval": "^6.3.0",
-    "onnxruntime-web": "1.27.0",
+    "onnxruntime-web": "1.31.1",
     "react": "^19.3.1",
     "comlink": "^4.4.2",
     "@proj-airi/trace-kit": "0.15.5"
