@@ -42,9 +42,9 @@ the reply pipeline runs. Only finalized transcripts go into history and prompts.
 
 These are spec-named choices. **Do not rewrite or substitute them** with hand-rolled equivalents:
 
-- **LLM → xsAI v1**. Use the pinned provider preview from xsAI PR #350 to resolve
+- **LLM → xsAI v1**. Use `xsai` and `@xsai-ext/providers` to resolve
   model routes and xsAI's text adapters for streaming. Read the repo's xsAI skill in
-  `.agents/skills/xsai/` and verify v1 calls against the pinned types before editing `packages/llm`.
+  `.agents/skills/xsai/` and verify v1 calls against the installed types before editing `packages/llm`.
 - **Prompts → Velin** (`@velin-dev/core-react`). Render the existing TSX prompts.
 - **Speech → Sherpaw**. The model catalog pins Zipformer, X-ASR, and Paraformer.
   Silero v5 detects speech boundaries and CAM++ supplies speaker embeddings.

@@ -24,7 +24,7 @@
     "@proj-airi/ui-timeline": "0.15.5",
     "@proj-airi/ui-trace": "0.15.5",
     "@sherpaw/speaker-diarization": "0.3.0",
-    "onnxruntime-web": "1.27.0",
+    "onnxruntime-web": "1.31.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "reka-ui": "2.12.0",
