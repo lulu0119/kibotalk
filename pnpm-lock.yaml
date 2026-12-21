@@ -200,20 +200,20 @@ importers:
         specifier: workspace:*
         version: link:../../packages/ui
       '@proj-airi/stream-kit':
-        specifier: 0.15.5
-        version: 0.15.5
+        specifier: 0.16.2
+        version: 0.16.2
       '@proj-airi/trace-kit':
-        specifier: 0.15.5
-        version: 0.15.5(typescript@5.9.3)
+        specifier: 0.16.2
+        version: 0.16.2(typescript@5.9.3)
       '@proj-airi/ui':
-        specifier: 0.15.5
-        version: 0.15.5(@nuxt/kit@3.21.11)(typescript@5.9.3)
+        specifier: 0.16.2
+        version: 0.16.2(@nuxt/kit@3.21.11)(typescript@5.9.3)
       '@proj-airi/ui-timeline':
-        specifier: 0.15.5
-        version: 0.15.5(@nuxt/kit@3.21.11)(typescript@5.9.3)
+        specifier: 0.16.2
+        version: 0.16.2(@nuxt/kit@3.21.11)(typescript@5.9.3)
       '@proj-airi/ui-trace':
-        specifier: 0.15.5
-        version: 0.15.5(@nuxt/kit@3.21.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3)
+        specifier: 0.16.2
+        version: 0.16.2(@nuxt/kit@3.21.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3)
       '@sherpaw/speaker-diarization':
         specifier: 0.3.0
         version: 0.3.0(electron@45.7.0)(h3@2.0.8(crossws@0.4.12(srvx@1.0.8)))(hono@4.12.31)(onnxruntime-web@1.31.1)
@@ -401,8 +401,8 @@ importers:
         specifier: workspace:*
         version: link:../speaker
       '@proj-airi/trace-kit':
-        specifier: 0.15.5
-        version: 0.15.5(typescript@5.9.3)
+        specifier: 0.16.2
+        version: 0.16.2(typescript@5.9.3)
       '@sherpaw/asr':
         specifier: 0.3.0
         version: 0.3.0(onnxruntime-web@1.31.1)
@@ -499,8 +499,8 @@ importers:
         specifier: workspace:*
         version: link:../conversation
       '@proj-airi/trace-kit':
-        specifier: 0.15.5
-        version: 0.15.5(typescript@5.9.3)
+        specifier: 0.16.2
+        version: 0.16.2(typescript@5.9.3)
     devDependencies:
       typescript:
         specifier: ^5.9.3
@@ -2071,23 +2071,23 @@ packages:
   '@proj-airi/chromatic@2.0.1':
     resolution: {integrity: sha512-CTZMkkqYEpUdWM1eFqQcJE2FdFKWY7NyrNYfzD4908GYcSVQaJAliVTEGVajxUfOJP0aD13BSyN7vo1PmsuW/g==}
 
-  '@proj-airi/stream-kit@0.15.5':
-    resolution: {integrity: sha512-Th27YEedB9A2f+GRGZwIWbYDzKoXoMSOo9EQ07Ecqj58qwrlljmZ8Qity13W7oMIq11MypPTmR7vizSY7y/lSg==}
+  '@proj-airi/stream-kit@0.16.2':
+    resolution: {integrity: sha512-AVchIjSGQCmbnM6N0ad0E7zE3OI8YhjmBdpVci9S38LzE+5afUlgnKEDPigc3Okx7m7DwP5ROR/krPG3TGrjyA==}
 
-  '@proj-airi/timeline-canvas@0.15.5':
-    resolution: {integrity: sha512-V+7nTisZxjltbosOXk5xmpNFkaVIoNBikzYMH5xK8cFSDJJd2giU5r6RsFx4798Pj29lFfPjuWGX+J6IZkLsDA==}
+  '@proj-airi/timeline-canvas@0.16.2':
+    resolution: {integrity: sha512-gGY1/64Os0eg0EyQMgtqbUwxdpkMNBmCSzt21qqWwsw4/aemmsf3vhVKzps1TBsFy4sdASZInDWkurDNdcztcw==}
 
-  '@proj-airi/trace-kit@0.15.5':
-    resolution: {integrity: sha512-D6r+A2IVc7Xv++WJmgyDapnsGr5rx5OiKpqNr+DQtaZuLH8g4JeINSLr15zu3a3MJflyNdtJllfSunOlkd+wNg==}
+  '@proj-airi/trace-kit@0.16.2':
+    resolution: {integrity: sha512-YBqT+GuINAqUe2yoF/LrN0V3ECrAF1olawY3WTMKmq5zU1k80Dy8fAdKi25OqFp+QP93PkrvYmCdJ5q8ZIhrXQ==}
 
-  '@proj-airi/ui-timeline@0.15.5':
-    resolution: {integrity: sha512-/nxsPwghHPiSZRLzNrUAuk3YTsk95X4xjZxMG4kS5Aa238RnCjZU448t8IB+NcKZtq8dMhNnsY9wkrikA+MMvQ==}
+  '@proj-airi/ui-timeline@0.16.2':
+    resolution: {integrity: sha512-2mjEJ7xTS7Y7yzWGV6TB8bILUO+WFaWmW5h8jXd2E/jwDVgT8L2FW1QVOHIWAyp1y7krCfs2784+Gz6G7RIXmg==}
 
-  '@proj-airi/ui-trace@0.15.5':
-    resolution: {integrity: sha512-rG03Lrmu4BcPQh0x5G1aY2iA1Z4kX4cZuyg49ZBSTjwgx7nqJqRYTLWNElUfKo/vrZ4h3DbANPjrnjGlYRb59Q==}
+  '@proj-airi/ui-trace@0.16.2':
+    resolution: {integrity: sha512-n33OIQ3NKkf28AgqSKzgbbBuXkv6vRDFZ9umKb36RbdJi3rfSRmoaW2YyJ49VuaOeAZM5Rdt18cchT4KYfJqsw==}
 
-  '@proj-airi/ui@0.15.5':
-    resolution: {integrity: sha512-ACwQExEnD4zNjrLez3d8no0JzQAHR0kxxRWeU9de61+LgMCR8lQrcNQZmOoTYHjKRdlJQXRcLOsWAJ3E2qLsiQ==}
+  '@proj-airi/ui@0.16.2':
+    resolution: {integrity: sha512-0JAwhho+035HXKrPmPEbJHi1Vd5ztwqX0zcUBPhw0sojPD3LgH7d1w9LtjC7zLWjyFVGkD2BAVojQC0dkqJsjA==}
 
   '@protobufjs/aspromise@1.1.2':
     resolution: {integrity: sha512-j+gKExEuLmKwvz3OgROXtrJ2UG2x8Ch2YZUxahh+s1F2HZ+wAceUNLkvy6zKCPVRkU++ZWQrdxsUeQXmcg4uoQ==}
@@ -9214,22 +9214,22 @@ snapshots:
     dependencies:
       culori: 4.0.2
 
-  '@proj-airi/stream-kit@0.15.5': {}
+  '@proj-airi/stream-kit@0.16.2': {}
 
-  '@proj-airi/timeline-canvas@0.15.5': {}
+  '@proj-airi/timeline-canvas@0.16.2': {}
 
-  '@proj-airi/trace-kit@0.15.5(typescript@5.9.3)':
+  '@proj-airi/trace-kit@0.16.2(typescript@5.9.3)':
     dependencies:
-      '@proj-airi/stream-kit': 0.15.5
+      '@proj-airi/stream-kit': 0.16.2
       es-toolkit: 1.53.2
       valibot: 1.4.2(typescript@5.9.3)
     transitivePeerDependencies:
       - typescript
 
-  '@proj-airi/ui-timeline@0.15.5(@nuxt/kit@3.21.11)(typescript@5.9.3)':
+  '@proj-airi/ui-timeline@0.16.2(@nuxt/kit@3.21.11)(typescript@5.9.3)':
     dependencies:
-      '@proj-airi/timeline-canvas': 0.15.5
-      '@proj-airi/ui': 0.15.5(@nuxt/kit@3.21.11)(typescript@5.9.3)
+      '@proj-airi/timeline-canvas': 0.16.2
+      '@proj-airi/ui': 0.16.2(@nuxt/kit@3.21.11)(typescript@5.9.3)
       '@vueuse/core': 14.4.0(vue@3.5.47(typescript@5.9.3))
       reka-ui: 2.12.0(vue@3.5.47(typescript@5.9.3))
       vue: 3.5.47(typescript@5.9.3)
@@ -9238,14 +9238,14 @@ snapshots:
       - '@vue/composition-api'
       - typescript
 
-  '@proj-airi/ui-trace@0.15.5(@nuxt/kit@3.21.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3)':
+  '@proj-airi/ui-trace@0.16.2(@nuxt/kit@3.21.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3)':
     dependencies:
       '@iconify-json/mingcute': 1.2.10
       '@proj-airi/chromatic': 2.0.1
-      '@proj-airi/timeline-canvas': 0.15.5
-      '@proj-airi/trace-kit': 0.15.5(typescript@5.9.3)
-      '@proj-airi/ui': 0.15.5(@nuxt/kit@3.21.11)(typescript@5.9.3)
-      '@proj-airi/ui-timeline': 0.15.5(@nuxt/kit@3.21.11)(typescript@5.9.3)
+      '@proj-airi/timeline-canvas': 0.16.2
+      '@proj-airi/trace-kit': 0.16.2(typescript@5.9.3)
+      '@proj-airi/ui': 0.16.2(@nuxt/kit@3.21.11)(typescript@5.9.3)
+      '@proj-airi/ui-timeline': 0.16.2(@nuxt/kit@3.21.11)(typescript@5.9.3)
       '@vueuse/core': 14.4.0(vue@3.5.47(typescript@5.9.3))
       culori: 4.0.2
       es-toolkit: 1.53.2
@@ -9264,11 +9264,11 @@ snapshots:
       - svelte
       - typescript
 
-  '@proj-airi/ui@0.15.5(@nuxt/kit@3.21.11)(typescript@5.9.3)':
+  '@proj-airi/ui@0.16.2(@nuxt/kit@3.21.11)(typescript@5.9.3)':
     dependencies:
       '@moeru/std': 0.1.0-beta.17
       '@vueuse/core': 14.4.0(vue@3.5.47(typescript@5.9.3))
-      floating-vue: 5.2.2(@nuxt/kit@3.21.11)(vue@3.5.47(typescript@5.9.3))
+      floating-vue: 5.4.0(@nuxt/kit@3.21.11)(vue@3.5.47(typescript@5.9.3))
       reka-ui: 2.12.0(vue@3.5.47(typescript@5.9.3))
       vaul-vue: 0.4.1(reka-ui@2.12.0(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
       vue: 3.5.47(typescript@5.9.3)
@@ -12958,19 +12958,18 @@ snapshots:
 
   flatbuffers@25.9.23: {}
 
-  floating-vue@5.2.2(@nuxt/kit@3.21.11)(vue@3.5.47(typescript@5.9.3)):
-    dependencies:
-      '@floating-ui/dom': 1.1.1
-      vue: 3.5.47(typescript@5.9.3)
-      vue-resize: 2.0.0-alpha.1(vue@3.5.47(typescript@5.9.3))
-    optionalDependencies:
-      '@nuxt/kit': 3.21.11
-
   floating-vue@5.2.2(@nuxt/kit@3.21.11)(vue@3.5.47(typescript@6.0.3)):
     dependencies:
       '@floating-ui/dom': 1.1.1
       vue: 3.5.47(typescript@6.0.3)
       vue-resize: 2.0.0-alpha.1(vue@3.5.47(typescript@6.0.3))
+    optionalDependencies:
+      '@nuxt/kit': 3.21.11
+
+  floating-vue@5.4.0(@nuxt/kit@3.21.11)(vue@3.5.47(typescript@5.9.3)):
+    dependencies:
+      '@floating-ui/dom': 1.8.0
+      vue: 3.5.47(typescript@5.9.3)
     optionalDependencies:
       '@nuxt/kit': 3.21.11
 
@@ -15804,10 +15803,6 @@ snapshots:
       '@intlify/devtools-types': 11.5.1
       '@intlify/shared': 11.5.1
       '@vue/devtools-api': 6.6.4
-      vue: 3.5.47(typescript@5.9.3)
-
-  vue-resize@2.0.0-alpha.1(vue@3.5.47(typescript@5.9.3)):
-    dependencies:
       vue: 3.5.47(typescript@5.9.3)
 
   vue-resize@2.0.0-alpha.1(vue@3.5.47(typescript@6.0.3)):
