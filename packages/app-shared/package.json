@@ -35,6 +35,6 @@
     "onnxruntime-web": "1.31.1",
     "react": "^19.3.1",
     "comlink": "^4.4.2",
-    "@proj-airi/trace-kit": "0.15.5"
+    "@proj-airi/trace-kit": "0.16.2"
   }
 }
