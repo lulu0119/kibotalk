@@ -449,11 +449,14 @@ importers:
   packages/llm:
     dependencies:
       '@xsai-ext/providers':
-        specifier: https://pkg.pr.new/@xsai-ext/providers@336f9cc
-        version: https://pkg.pr.new/@xsai-ext/providers@336f9cc(xsai@https://pkg.pr.new/xsai@336f9cc)
+        specifier: ^1.0.0-beta.15
+        version: 1.0.0-beta.15(@xsai/audio@1.0.0-beta.15)(@xsai/decide@1.0.0-beta.15(@xsai/text@1.0.0-beta.15))(@xsai/embed@1.0.0-beta.15)(@xsai/image@1.0.0-beta.15)(@xsai/model@1.0.0-beta.15)(@xsai/text-chat@1.0.0-beta.15(@xsai/text@1.0.0-beta.15))(@xsai/text-messages@1.0.0-beta.15(@xsai/text@1.0.0-beta.15))(@xsai/text-responses@1.0.0-beta.15(@xsai/text@1.0.0-beta.15))(@xsai/text@1.0.0-beta.15)(xsai@1.0.0-beta.15)
+      '@xsai-ext/providers-data':
+        specifier: ^1.0.0-beta.15
+        version: 1.0.0-beta.15(@xsai-ext/providers@1.0.0-beta.15(@xsai/audio@1.0.0-beta.15)(@xsai/decide@1.0.0-beta.15(@xsai/text@1.0.0-beta.15))(@xsai/embed@1.0.0-beta.15)(@xsai/image@1.0.0-beta.15)(@xsai/model@1.0.0-beta.15)(@xsai/text-chat@1.0.0-beta.15(@xsai/text@1.0.0-beta.15))(@xsai/text-messages@1.0.0-beta.15(@xsai/text@1.0.0-beta.15))(@xsai/text-responses@1.0.0-beta.15(@xsai/text@1.0.0-beta.15))(@xsai/text@1.0.0-beta.15)(xsai@1.0.0-beta.15))
       xsai:
-        specifier: https://pkg.pr.new/xsai@336f9cc
-        version: https://pkg.pr.new/xsai@336f9cc
+        specifier: ^1.0.0-beta.15
+        version: 1.0.0-beta.15
     devDependencies:
       typescript:
         specifier: ^5.9.3
@@ -3899,35 +3902,72 @@ packages:
     peerDependencies:
       '@xsai/generate-transcription': '>=0.5.0-beta.8 <0.6.0'
 
+  '@xsai-ext/providers-data@1.0.0-beta.15':
+    resolution: {integrity: sha512-zCTNb4RJ092FXuuPYUZJXD97BNj9eRlevOEuSj3dX0ZGXV4GPW2QLPN00L1deA/g7cOOlDXAtEwMMivHKgWciw==}
+    engines: {node: '>=26'}
+    peerDependencies:
+      '@xsai-ext/providers': 1.0.0-beta.15
+    peerDependenciesMeta:
+      '@xsai-ext/providers':
+        optional: true
+
   '@xsai-ext/providers@0.5.0-beta.6':
     resolution: {integrity: sha512-DNvYbSN+/xQEYV2Kpq+4k2haZNGdQebZ06Zs87/0DHqSCyZyacFhHSriLQrkhFmDbDWI+2pVV+DRs0qjvHNa+w==}
 
-  '@xsai-ext/providers@https://pkg.pr.new/@xsai-ext/providers@336f9cc':
-    resolution: {integrity: sha512-sN1ZK5+aYYfI0KvuDrF5ItFuOuRZOT2hY4qZtvPWxTl5yKof5lxuYkuVHiJLCqHpoh4G/XxF2zZcy0uOxy20oQ==, tarball: https://pkg.pr.new/@xsai-ext/providers@336f9cc}
-    version: 0.0.0-preview-336f9cc
+  '@xsai-ext/providers@1.0.0-beta.15':
+    resolution: {integrity: sha512-0nfkvrHFsdfz7aoP8+S5GbXjwZc5jg1quEmQTZMAe+/58VYOIclXUEKAyqxcGARftCLKl5KAHO6iGlEF5OaDbg==}
     engines: {node: '>=26'}
     peerDependencies:
-      xsai: 1.0.0-beta.7
+      '@xsai/audio': 1.0.0-beta.15
+      '@xsai/decide': 1.0.0-beta.15
+      '@xsai/embed': 1.0.0-beta.15
+      '@xsai/image': 1.0.0-beta.15
+      '@xsai/model': 1.0.0-beta.15
+      '@xsai/text': 1.0.0-beta.15
+      '@xsai/text-chat': 1.0.0-beta.15
+      '@xsai/text-messages': 1.0.0-beta.15
+      '@xsai/text-responses': 1.0.0-beta.15
+      xsai: 1.0.0-beta.15
     peerDependenciesMeta:
+      '@xsai/audio':
+        optional: true
+      '@xsai/decide':
+        optional: true
+      '@xsai/embed':
+        optional: true
+      '@xsai/image':
+        optional: true
+      '@xsai/model':
+        optional: true
+      '@xsai/text':
+        optional: true
+      '@xsai/text-chat':
+        optional: true
+      '@xsai/text-messages':
+        optional: true
+      '@xsai/text-responses':
+        optional: true
       xsai:
         optional: true
 
   '@xsai-ext/responses@0.5.0-beta.7':
     resolution: {integrity: sha512-PvEPsPejO6TyVxeJBBwQA7WQulHeAntCfYOnDyaxDZ5w4fRIYfMKdOWsjL58eVaPB+44CiEWS9jOMEpAF0lq/w==}
 
-  '@xsai/audio@https://pkg.pr.new/moeru-ai/xsai/@xsai/audio@336f9cc':
-    resolution: {integrity: sha512-bzPlhYDcIUcqvXneI/82F2vM4wqXY0A9lChWUNfvxWlJKBXI4QGuRjk+uIDs65avs/KPXYbPwJp7cs49bGtphw==, tarball: https://pkg.pr.new/moeru-ai/xsai/@xsai/audio@336f9cc}
-    version: 0.0.0-preview-336f9cc
+  '@xsai/audio@1.0.0-beta.15':
+    resolution: {integrity: sha512-83e+JijqyFy+6aHsKLJA4z3LfDdY/zLaDEqQPFY8Lquw4swL0vr/pvwJwKGVY8gC1f9aamqGQ80++xEDxzqQXw==}
     engines: {node: '>=26'}
 
-  '@xsai/decide@https://pkg.pr.new/moeru-ai/xsai/@xsai/decide@336f9cc':
-    resolution: {integrity: sha512-Y8irCgErBAwsEPng6Gcj8/UkZg0RSoIhcDUSIuFMhal+f6ZY0TfkTN1JYxvZhHmnPna8/6TKiEG91urZXvJgyg==, tarball: https://pkg.pr.new/moeru-ai/xsai/@xsai/decide@336f9cc}
-    version: 0.0.0-preview-336f9cc
+  '@xsai/decide@1.0.0-beta.15':
+    resolution: {integrity: sha512-32blDhri8ryypR3sT0QBvN2kGK6KbfkbWkdLJ89KBWPW6R5OXlPaNQfV6KYGjp0pyrhkpGjA+spWlx/jwknVSw==}
     engines: {node: '>=26'}
+    peerDependencies:
+      '@xsai/text': 1.0.0-beta.15
+    peerDependenciesMeta:
+      '@xsai/text':
+        optional: true
 
-  '@xsai/embed@https://pkg.pr.new/moeru-ai/xsai/@xsai/embed@336f9cc':
-    resolution: {integrity: sha512-/Pf8UZVN3j6BxWfXhNzAhNzujeAlO3QzBZkVNUhWFXmLgDOVDtK72MdhWUMT6xdSzeEYGuqs5SsSY46tESIDdA==, tarball: https://pkg.pr.new/moeru-ai/xsai/@xsai/embed@336f9cc}
-    version: 0.0.0-preview-336f9cc
+  '@xsai/embed@1.0.0-beta.15':
+    resolution: {integrity: sha512-DoDBb2RjxflJHs+IOcL4F+TkfpswMp6GMlMia1aS0eeNzbBJ2j2NGRg/OjOd8m72e2JQP832o31dVxYmhE9Iug==}
     engines: {node: '>=26'}
 
   '@xsai/generate-text@0.4.4':
@@ -3942,14 +3982,12 @@ packages:
   '@xsai/generate-transcription@0.5.0-beta.8':
     resolution: {integrity: sha512-GrPYtuQzPT/3RdSiIClKREZRupfoExwFfzA3SUArDDTGWrfKlEAFtpln8WcAfcL73Ul/zfjaWwr3x2D+jkMtnw==}
 
-  '@xsai/image@https://pkg.pr.new/moeru-ai/xsai/@xsai/image@336f9cc':
-    resolution: {integrity: sha512-NTvif9J+CuIFE0qLyGvBKSbfiKY/FbMdAfCw9RNtuhLpss9da/zLf34dXKSVaszItEdrGsbqAwJX8hGOVy6JGg==, tarball: https://pkg.pr.new/moeru-ai/xsai/@xsai/image@336f9cc}
-    version: 0.0.0-preview-336f9cc
+  '@xsai/image@1.0.0-beta.15':
+    resolution: {integrity: sha512-lzHqPmoM8DVjabJtPTs5T27WiwkNIpKbtxmtj85U5BLoT5yEv3REDt2BBOkPA8tYIg/Dq8IeSA1MHEYraZIy7g==}
     engines: {node: '>=26'}
 
-  '@xsai/model@https://pkg.pr.new/moeru-ai/xsai/@xsai/model@336f9cc':
-    resolution: {integrity: sha512-XcKKzg49A5QKtDEV+3SeWagihlThzubELvWCxG3doqEJNiTX2FeNo80lpmpHngFm0Ecd+uLwqdk7jMBHcTZb9g==, tarball: https://pkg.pr.new/moeru-ai/xsai/@xsai/model@336f9cc}
-    version: 0.0.0-preview-336f9cc
+  '@xsai/model@1.0.0-beta.15':
+    resolution: {integrity: sha512-xeVn2R1xb1qbhGxnFGQoXGllrydHszIF5bgRmmYBhpAS2KL5Y5aoNx3pQxgvesjQ9f9RB5PhKkGWVz4AQflwfg==}
     engines: {node: '>=26'}
 
   '@xsai/shared-chat@0.4.4':
@@ -3976,38 +4014,33 @@ packages:
   '@xsai/shared@0.5.0-beta.8':
     resolution: {integrity: sha512-oXIP5KPPdyKJu0UKZfxOckCU60EBEY6Ds6hAYtsjH2chXmLmsBkH9R+163Eki4fBXaLz/v8+iwfsHgrkxRig4g==}
 
-  '@xsai/shared@https://pkg.pr.new/moeru-ai/xsai/@xsai/shared@336f9cc':
-    resolution: {integrity: sha512-XbWxRI5xeUm4RByw2zvIEvfg5mGOTfHrkGxEcT29zcueqNvmRz1cw84jnAVMRoR35FH5dIpuaC+KDXWztXbGWw==, tarball: https://pkg.pr.new/moeru-ai/xsai/@xsai/shared@336f9cc}
-    version: 0.0.0-preview-336f9cc
+  '@xsai/shared@1.0.0-beta.15':
+    resolution: {integrity: sha512-BgGRxgXA0wDXHLXE3Uph1GtNxX3vp7asjF7VXlO3cVDGDlTv1XSphj6sxK9sx/fLqI3oGbWGF7MWwS/nlpY+og==}
     engines: {node: '>=26'}
 
   '@xsai/stream-text@0.5.0-beta.7':
     resolution: {integrity: sha512-6k7Go5puN58epLW5dGQrjwcpXCj5p/mj5WqpX31ePgIPcqcg7ewOW5Tlumnq2KbyA/+lYAPF2mtMkxKdiG9ALA==}
 
-  '@xsai/text-chat@https://pkg.pr.new/moeru-ai/xsai/@xsai/text-chat@336f9cc':
-    resolution: {integrity: sha512-hubyCATESRTVfQ4MgsXLJjUbCw+RqQjILgD44c6Mxn1Xq6Ff3RKvT4vEih3sBgh1TqnY8mT5FnQw87GVeS5wWg==, tarball: https://pkg.pr.new/moeru-ai/xsai/@xsai/text-chat@336f9cc}
-    version: 0.0.0-preview-336f9cc
+  '@xsai/text-chat@1.0.0-beta.15':
+    resolution: {integrity: sha512-bvRubyh2dT43L4DPXLayqsLZIsTEQOYnfjqocYXPAMjy5R95rclEdM8Sknd7L4DpQtZ9/v+DJMpkTCI6dfZ5hg==}
     engines: {node: '>=26'}
     peerDependencies:
-      '@xsai/text': 1.0.0-beta.7
+      '@xsai/text': 1.0.0-beta.15
 
-  '@xsai/text-messages@https://pkg.pr.new/moeru-ai/xsai/@xsai/text-messages@336f9cc':
-    resolution: {integrity: sha512-KQKLxdZhPYzamqabeQVOIGcfBBxd/K1TEOC9AxC9xS2Db6W4vnUTEfP/dzlBuoUhKMtqwaD1ygO5D41WgqMZsA==, tarball: https://pkg.pr.new/moeru-ai/xsai/@xsai/text-messages@336f9cc}
-    version: 0.0.0-preview-336f9cc
+  '@xsai/text-messages@1.0.0-beta.15':
+    resolution: {integrity: sha512-oc6svg6GA/oeZgxEXFYTmBweP/OZJdJveMEoyiHxGgdFpdGBBYsRMaNA5XS5ANSJSy+oYmeqn688S2v1Dpt5tA==}
     engines: {node: '>=26'}
     peerDependencies:
-      '@xsai/text': 1.0.0-beta.7
+      '@xsai/text': 1.0.0-beta.15
 
-  '@xsai/text-responses@https://pkg.pr.new/moeru-ai/xsai/@xsai/text-responses@336f9cc':
-    resolution: {integrity: sha512-paWgQdemUdL+h0SvGzKTjiGl/vpXpecVutOIxHmnaGNBQPFXOY8cfFsKeRaJnGkKe/lIqrUoV91nZwYhHs93nA==, tarball: https://pkg.pr.new/moeru-ai/xsai/@xsai/text-responses@336f9cc}
-    version: 0.0.0-preview-336f9cc
+  '@xsai/text-responses@1.0.0-beta.15':
+    resolution: {integrity: sha512-cflWe9GI0mD6ON2tWncnujMfeybqXri7l7/PtThhgBmmApDB3i8dQkBtzjMXpYwI62jU1IZ6AT83pNWSBrrIkQ==}
     engines: {node: '>=26'}
     peerDependencies:
-      '@xsai/text': 1.0.0-beta.7
+      '@xsai/text': 1.0.0-beta.15
 
-  '@xsai/text@https://pkg.pr.new/moeru-ai/xsai/@xsai/text@336f9cc':
-    resolution: {integrity: sha512-02mzNTJ3ECbdj4d2VQwsJAMs260ZZqePBqHsrY1AKMwSH9e/pZmc7Jm2hyJYyQOOjG+JxnP8O4FL0p7YK+4B9A==, tarball: https://pkg.pr.new/moeru-ai/xsai/@xsai/text@336f9cc}
-    version: 0.0.0-preview-336f9cc
+  '@xsai/text@1.0.0-beta.15':
+    resolution: {integrity: sha512-ZmltRoeIDEJF9R8UMEEcM/2QNNsSJ9vJcOZfNeDVCAKXUCvGT6Hp6P3hk59w36pXqCyzeBTlQH3cTJFc/CIGjQ==}
     engines: {node: '>=26'}
 
   '@xsai/tool@0.5.0-beta.7':
@@ -7645,9 +7678,8 @@ packages:
     resolution: {integrity: sha512-yMqGBqtXyeN1e3TGYvgNgDVZ3j84W4cwkOXQswghol6APgZWaff9lnbvN7MHYJOiXsvGPXtjTYJEiC9J2wv9Eg==}
     engines: {node: '>=8.0'}
 
-  xsai@https://pkg.pr.new/xsai@336f9cc:
-    resolution: {integrity: sha512-d5xvWIBajGDn2WUM3OLz0zy5jkBoroF4CiUgvNLmdMPWJnTmS+t4ugzYoYWVwSQKmfleh3aZfWH3ZwGc0Wz8Uw==, tarball: https://pkg.pr.new/xsai@336f9cc}
-    version: 0.0.0-preview-336f9cc
+  xsai@1.0.0-beta.15:
+    resolution: {integrity: sha512-2bnRl95m3UjZU1N4tjaqebB9RBshVpc9fqFkEb29Q1yUVriYRxMs33rw3QaKNW7hT/H0f2QKdFA4TGYTzmG65g==}
     engines: {node: '>=26'}
 
   xsschema@0.5.0-beta.7:
@@ -11324,13 +11356,28 @@ snapshots:
       '@xsai/generate-transcription': 0.5.0-beta.8
       '@xsai/shared': 0.5.0-beta.8
 
+  '@xsai-ext/providers-data@1.0.0-beta.15(@xsai-ext/providers@1.0.0-beta.15(@xsai/audio@1.0.0-beta.15)(@xsai/decide@1.0.0-beta.15(@xsai/text@1.0.0-beta.15))(@xsai/embed@1.0.0-beta.15)(@xsai/image@1.0.0-beta.15)(@xsai/model@1.0.0-beta.15)(@xsai/text-chat@1.0.0-beta.15(@xsai/text@1.0.0-beta.15))(@xsai/text-messages@1.0.0-beta.15(@xsai/text@1.0.0-beta.15))(@xsai/text-responses@1.0.0-beta.15(@xsai/text@1.0.0-beta.15))(@xsai/text@1.0.0-beta.15)(xsai@1.0.0-beta.15))':
+    optionalDependencies:
+      '@xsai-ext/providers': 1.0.0-beta.15(@xsai/audio@1.0.0-beta.15)(@xsai/decide@1.0.0-beta.15(@xsai/text@1.0.0-beta.15))(@xsai/embed@1.0.0-beta.15)(@xsai/image@1.0.0-beta.15)(@xsai/model@1.0.0-beta.15)(@xsai/text-chat@1.0.0-beta.15(@xsai/text@1.0.0-beta.15))(@xsai/text-messages@1.0.0-beta.15(@xsai/text@1.0.0-beta.15))(@xsai/text-responses@1.0.0-beta.15(@xsai/text@1.0.0-beta.15))(@xsai/text@1.0.0-beta.15)(xsai@1.0.0-beta.15)
+
   '@xsai-ext/providers@0.5.0-beta.6':
     dependencies:
       '@xsai/shared': 0.5.0-beta.6
 
-  '@xsai-ext/providers@https://pkg.pr.new/@xsai-ext/providers@336f9cc(xsai@https://pkg.pr.new/xsai@336f9cc)':
+  '@xsai-ext/providers@1.0.0-beta.15(@xsai/audio@1.0.0-beta.15)(@xsai/decide@1.0.0-beta.15(@xsai/text@1.0.0-beta.15))(@xsai/embed@1.0.0-beta.15)(@xsai/image@1.0.0-beta.15)(@xsai/model@1.0.0-beta.15)(@xsai/text-chat@1.0.0-beta.15(@xsai/text@1.0.0-beta.15))(@xsai/text-messages@1.0.0-beta.15(@xsai/text@1.0.0-beta.15))(@xsai/text-responses@1.0.0-beta.15(@xsai/text@1.0.0-beta.15))(@xsai/text@1.0.0-beta.15)(xsai@1.0.0-beta.15)':
+    dependencies:
+      '@xsai/shared': 1.0.0-beta.15
     optionalDependencies:
-      xsai: https://pkg.pr.new/xsai@336f9cc
+      '@xsai/audio': 1.0.0-beta.15
+      '@xsai/decide': 1.0.0-beta.15(@xsai/text@1.0.0-beta.15)
+      '@xsai/embed': 1.0.0-beta.15
+      '@xsai/image': 1.0.0-beta.15
+      '@xsai/model': 1.0.0-beta.15
+      '@xsai/text': 1.0.0-beta.15
+      '@xsai/text-chat': 1.0.0-beta.15(@xsai/text@1.0.0-beta.15)
+      '@xsai/text-messages': 1.0.0-beta.15(@xsai/text@1.0.0-beta.15)
+      '@xsai/text-responses': 1.0.0-beta.15(@xsai/text@1.0.0-beta.15)
+      xsai: 1.0.0-beta.15
 
   '@xsai-ext/responses@0.5.0-beta.7(@valibot/to-json-schema@1.7.1(valibot@1.4.2(typescript@5.9.3)))(zod@4.6.7)':
     dependencies:
@@ -11346,18 +11393,19 @@ snapshots:
       - zod
       - zod-to-json-schema
 
-  '@xsai/audio@https://pkg.pr.new/moeru-ai/xsai/@xsai/audio@336f9cc':
+  '@xsai/audio@1.0.0-beta.15':
     dependencies:
-      '@xsai/shared': https://pkg.pr.new/moeru-ai/xsai/@xsai/shared@336f9cc
+      '@xsai/shared': 1.0.0-beta.15
 
-  '@xsai/decide@https://pkg.pr.new/moeru-ai/xsai/@xsai/decide@336f9cc':
+  '@xsai/decide@1.0.0-beta.15(@xsai/text@1.0.0-beta.15)':
     dependencies:
-      '@xsai/shared': https://pkg.pr.new/moeru-ai/xsai/@xsai/shared@336f9cc
-      '@xsai/text': https://pkg.pr.new/moeru-ai/xsai/@xsai/text@336f9cc
+      '@xsai/shared': 1.0.0-beta.15
+    optionalDependencies:
+      '@xsai/text': 1.0.0-beta.15
 
-  '@xsai/embed@https://pkg.pr.new/moeru-ai/xsai/@xsai/embed@336f9cc':
+  '@xsai/embed@1.0.0-beta.15':
     dependencies:
-      '@xsai/shared': https://pkg.pr.new/moeru-ai/xsai/@xsai/shared@336f9cc
+      '@xsai/shared': 1.0.0-beta.15
 
   '@xsai/generate-text@0.4.4':
     dependencies:
@@ -11378,13 +11426,13 @@ snapshots:
     dependencies:
       '@xsai/shared': 0.5.0-beta.8
 
-  '@xsai/image@https://pkg.pr.new/moeru-ai/xsai/@xsai/image@336f9cc':
+  '@xsai/image@1.0.0-beta.15':
     dependencies:
-      '@xsai/shared': https://pkg.pr.new/moeru-ai/xsai/@xsai/shared@336f9cc
+      '@xsai/shared': 1.0.0-beta.15
 
-  '@xsai/model@https://pkg.pr.new/moeru-ai/xsai/@xsai/model@336f9cc':
+  '@xsai/model@1.0.0-beta.15':
     dependencies:
-      '@xsai/shared': https://pkg.pr.new/moeru-ai/xsai/@xsai/shared@336f9cc
+      '@xsai/shared': 1.0.0-beta.15
 
   '@xsai/shared-chat@0.4.4':
     dependencies:
@@ -11410,7 +11458,7 @@ snapshots:
 
   '@xsai/shared@0.5.0-beta.8': {}
 
-  '@xsai/shared@https://pkg.pr.new/moeru-ai/xsai/@xsai/shared@336f9cc': {}
+  '@xsai/shared@1.0.0-beta.15': {}
 
   '@xsai/stream-text@0.5.0-beta.7':
     dependencies:
@@ -11418,24 +11466,24 @@ snapshots:
       '@xsai/shared-chat': 0.5.0-beta.7
       '@xsai/shared-stream': 0.5.0-beta.7
 
-  '@xsai/text-chat@https://pkg.pr.new/moeru-ai/xsai/@xsai/text-chat@336f9cc(@xsai/text@https://pkg.pr.new/moeru-ai/xsai/@xsai/text@336f9cc)':
+  '@xsai/text-chat@1.0.0-beta.15(@xsai/text@1.0.0-beta.15)':
     dependencies:
-      '@xsai/shared': https://pkg.pr.new/moeru-ai/xsai/@xsai/shared@336f9cc
-      '@xsai/text': https://pkg.pr.new/moeru-ai/xsai/@xsai/text@336f9cc
+      '@xsai/shared': 1.0.0-beta.15
+      '@xsai/text': 1.0.0-beta.15
 
-  '@xsai/text-messages@https://pkg.pr.new/moeru-ai/xsai/@xsai/text-messages@336f9cc(@xsai/text@https://pkg.pr.new/moeru-ai/xsai/@xsai/text@336f9cc)':
+  '@xsai/text-messages@1.0.0-beta.15(@xsai/text@1.0.0-beta.15)':
     dependencies:
-      '@xsai/shared': https://pkg.pr.new/moeru-ai/xsai/@xsai/shared@336f9cc
-      '@xsai/text': https://pkg.pr.new/moeru-ai/xsai/@xsai/text@336f9cc
+      '@xsai/shared': 1.0.0-beta.15
+      '@xsai/text': 1.0.0-beta.15
 
-  '@xsai/text-responses@https://pkg.pr.new/moeru-ai/xsai/@xsai/text-responses@336f9cc(@xsai/text@https://pkg.pr.new/moeru-ai/xsai/@xsai/text@336f9cc)':
+  '@xsai/text-responses@1.0.0-beta.15(@xsai/text@1.0.0-beta.15)':
     dependencies:
-      '@xsai/shared': https://pkg.pr.new/moeru-ai/xsai/@xsai/shared@336f9cc
-      '@xsai/text': https://pkg.pr.new/moeru-ai/xsai/@xsai/text@336f9cc
+      '@xsai/shared': 1.0.0-beta.15
+      '@xsai/text': 1.0.0-beta.15
 
-  '@xsai/text@https://pkg.pr.new/moeru-ai/xsai/@xsai/text@336f9cc':
+  '@xsai/text@1.0.0-beta.15':
     dependencies:
-      '@xsai/shared': https://pkg.pr.new/moeru-ai/xsai/@xsai/shared@336f9cc
+      '@xsai/shared': 1.0.0-beta.15
 
   '@xsai/tool@0.5.0-beta.7(@valibot/to-json-schema@1.7.1(valibot@1.4.2(typescript@5.9.3)))(zod@4.6.7)':
     dependencies:
@@ -15522,18 +15570,18 @@ snapshots:
 
   xmlbuilder@15.1.1: {}
 
-  xsai@https://pkg.pr.new/xsai@336f9cc:
+  xsai@1.0.0-beta.15:
     dependencies:
-      '@xsai/audio': https://pkg.pr.new/moeru-ai/xsai/@xsai/audio@336f9cc
-      '@xsai/decide': https://pkg.pr.new/moeru-ai/xsai/@xsai/decide@336f9cc
-      '@xsai/embed': https://pkg.pr.new/moeru-ai/xsai/@xsai/embed@336f9cc
-      '@xsai/image': https://pkg.pr.new/moeru-ai/xsai/@xsai/image@336f9cc
-      '@xsai/model': https://pkg.pr.new/moeru-ai/xsai/@xsai/model@336f9cc
-      '@xsai/shared': https://pkg.pr.new/moeru-ai/xsai/@xsai/shared@336f9cc
-      '@xsai/text': https://pkg.pr.new/moeru-ai/xsai/@xsai/text@336f9cc
-      '@xsai/text-chat': https://pkg.pr.new/moeru-ai/xsai/@xsai/text-chat@336f9cc(@xsai/text@https://pkg.pr.new/moeru-ai/xsai/@xsai/text@336f9cc)
-      '@xsai/text-messages': https://pkg.pr.new/moeru-ai/xsai/@xsai/text-messages@336f9cc(@xsai/text@https://pkg.pr.new/moeru-ai/xsai/@xsai/text@336f9cc)
-      '@xsai/text-responses': https://pkg.pr.new/moeru-ai/xsai/@xsai/text-responses@336f9cc(@xsai/text@https://pkg.pr.new/moeru-ai/xsai/@xsai/text@336f9cc)
+      '@xsai/audio': 1.0.0-beta.15
+      '@xsai/decide': 1.0.0-beta.15(@xsai/text@1.0.0-beta.15)
+      '@xsai/embed': 1.0.0-beta.15
+      '@xsai/image': 1.0.0-beta.15
+      '@xsai/model': 1.0.0-beta.15
+      '@xsai/shared': 1.0.0-beta.15
+      '@xsai/text': 1.0.0-beta.15
+      '@xsai/text-chat': 1.0.0-beta.15(@xsai/text@1.0.0-beta.15)
+      '@xsai/text-messages': 1.0.0-beta.15(@xsai/text@1.0.0-beta.15)
+      '@xsai/text-responses': 1.0.0-beta.15(@xsai/text@1.0.0-beta.15)
 
   xsschema@0.5.0-beta.7(@valibot/to-json-schema@1.7.1(valibot@1.4.2(typescript@5.9.3)))(zod@4.6.7):
     optionalDependencies:

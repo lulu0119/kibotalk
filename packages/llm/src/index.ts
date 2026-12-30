@@ -1,9 +1,9 @@
 import type { Provider } from '@xsai-ext/providers'
-import { anthropic } from '@xsai-ext/providers/models/anthropic'
-import { deepseek } from '@xsai-ext/providers/models/deepseek'
-import { google } from '@xsai-ext/providers/models/google'
-import { openai } from '@xsai-ext/providers/models/openai'
-import { openrouter } from '@xsai-ext/providers/models/openrouter'
+import anthropic from '@xsai-ext/providers-data/anthropic'
+import deepseek from '@xsai-ext/providers-data/deepseek'
+import google from '@xsai-ext/providers-data/google'
+import openai from '@xsai-ext/providers-data/openai'
+import openrouter from '@xsai-ext/providers-data/openrouter'
 import { chat, messages, responses, streamText, type HttpOptions, type StreamTextOptions } from 'xsai'
 
 export type ChatMessage = {
@@ -70,15 +70,29 @@ const providersByHost = new Map<string, Provider>([
   ['openrouter.ai', openrouter],
   ['eu.openrouter.ai', openrouter],
 ])
+const providersById = new Map<string, Provider>([
+  ['anthropic', anthropic],
+  ['deepseek', deepseek],
+  ['google', google],
+  ['openai', openai],
+])
 const disabledThinking = { extraBody: { thinking: { type: 'disabled' } } }
 const noReasoning = { reasoningEffort: 'none' } as const
+
+function resolveModelReasoning(provider: Provider | undefined, model: string) {
+  const direct = provider?.models[model]?.capabilities?.reasoning
+  if (direct || provider?.id !== 'openrouter') return direct
+  const slash = model.indexOf('/')
+  if (slash === -1) return undefined
+  return providersById.get(model.slice(0, slash))?.models[model.slice(slash + 1)]?.capabilities?.reasoning
+}
 
 function replyReasoningOptions(
   { model, protocol }: LlmSettings,
   provider: Provider | undefined,
 ): Pick<HttpOptions, 'extraBody'> & Pick<StreamTextOptions, 'reasoningEffort'> {
-  const reasoning = provider?.models[model]?.capabilities?.reasoning
-  const supportsNone = reasoning?.efforts?.includes('none')
+  const reasoning = resolveModelReasoning(provider, model)
+  const supportsNone = reasoning?.effort?.includes('none')
   if (supportsNone && protocol !== 'messages') return noReasoning
 
   switch (provider?.id) {

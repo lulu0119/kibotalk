@@ -264,7 +264,7 @@ export function ReplyModelSettings({
     )
   }
 
-  const requiresKey = Boolean(provider?.apiKeyEnv?.length)
+  const requiresKey = Boolean(provider?.env.length)
   const requireKeyForSetup = Boolean(onboarding) && requiresKey
   const canSubmit = !pending && settings.baseURL.trim() && settings.model.trim()
     && (!requireKeyForSetup || settings.apiKey.trim())
