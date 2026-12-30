@@ -18,7 +18,7 @@
     "test": "turbo test",
     "typecheck": "turbo typecheck"
   },
-  "packageManager": "pnpm@10.33.0",
+  "packageManager": "pnpm@10.34.10",
   "devDependencies": {
     "@alint-js/agent-apeira": "0.2.0",
     "@alint-js/cli": "0.2.0",
